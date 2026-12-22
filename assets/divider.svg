@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="26" viewBox="0 0 900 26" fill="none" role="img" aria-label="Decorative divider">
+  <defs>
+    <linearGradient id="line-left" x1="60" y1="13" x2="432" y2="13" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EFA9CC" stop-opacity="0"/>
+      <stop offset="0.55" stop-color="#E3A6C8" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#C084B8" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="line-right" x1="840" y1="13" x2="468" y2="13" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EFA9CC" stop-opacity="0"/>
+      <stop offset="0.55" stop-color="#E3A6C8" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#C084B8" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+  <rect x="60" y="12.25" width="372" height="1.5" rx="0.75" fill="url(#line-left)"/>
+  <rect x="468" y="12.25" width="372" height="1.5" rx="0.75" fill="url(#line-right)"/>
+  <circle cx="428" cy="13" r="2" fill="#CDB4DB"/>
+  <circle cx="472" cy="13" r="2" fill="#CDB4DB"/>
+  <path d="M450 3c1.2 5.8 3.9 8.5 10 10-6.1 1.5-8.8 4.2-10 10-1.2-5.8-3.9-8.5-10-10 6.1-1.5 8.8-4.2 10-10Z" fill="#B8628F"/>
+  <path d="M450 7.4c.6 2.9 1.9 4.2 5 5-3.1.8-4.4 2.1-5 5-.6-2.9-1.9-4.2-5-5 3.1-.8 4.4-2.1 5-5Z" fill="#FDE6F1"/>
+</svg>
